@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vibetesting-agent",
+  "main": "src/index.js",
+  "compatibility_date": "2026-07-31",
+  "account_id": "284c38635bb5bf7613ae1c038f15f878",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "d1_databases": [
+    {
+      "binding": "WAITLIST_DB",
+      "database_name": "vibetesting-waitlist",
+      "database_id": "e9a51ca4-65eb-4383-8fd6-37a327bb66a2",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "SITE_URL": "https://vibetestingagent.com"
+  }
+}
